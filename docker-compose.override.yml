@@ -1,0 +1,11 @@
+services:
+  app:
+    ports: !override
+      - "127.0.0.1:3010:3000"
+    mem_limit: 2g
+    networks:
+      - default
+      - npm_default
+networks:
+  npm_default:
+    external: true

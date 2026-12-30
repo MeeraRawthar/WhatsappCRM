@@ -30,15 +30,15 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const metadata: Metadata = {
   title: {
-    default: "wacrm",
-    template: "%s — wacrm",
+    default: "Awaredh CRM",
+    template: "%s — Awaredh CRM",
   },
   robots: {
     index: false,
     follow: false,
   },
   icons: {
-    icon: [{ url: "/icon" }],
+    icon: [{ url: "/awaredh-favicon.png" }],
   },
   formatDetection: {
     email: false,
